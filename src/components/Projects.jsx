@@ -1,4 +1,3 @@
-
 import { useMemo, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import {
@@ -12,12 +11,52 @@ import {
 
 const projects = [
   {
+    id: 8,
+    title: "Eventora – Event Management",
+    category: "Web Application",
+    description: "An event management application with event discovery, registration and booking management.",
+    github: "https://github.com/kavithaa153/eventora-event-management",
+    demo: "https://eventora-eventmanagement.netlify.app/",
+    technologies: ["React", "Vite", "Tailwind CSS", "React Router"],
+    featured: true,
+  },
+  {
+    id: 9,
+    title: "Haven Home – E-Commerce",
+    category: "Web Application",
+    description: "An e-commerce web application for home products.",
+    github: "https://github.com/kavithaa153/haven-home-ecommerce",
+    demo: "https://havehome.netlify.app/",
+    technologies: [],
+    featured: true,
+  },
+  {
+    id: 10,
+    title: "LearnSphere – Learning Management System",
+    category: "Web Application",
+    description: "A learning management system web application.",
+    github: "https://github.com/kavithaa153/learnsphere-lms",
+    demo: "https://learnss.netlify.app/",
+    technologies: [],
+    featured: true,
+  },
+  {
+    id: 11,
+    title: "NexaPeople – Employee Management",
+    category: "Web Application",
+    description: "An employee management web application.",
+    github: "https://github.com/kavithaa153/nexapeople-employee-management",
+    demo: "https://nexapeoplee.netlify.app/",
+    technologies: [],
+    featured: true,
+  },
+  {
     id: 1,
     title: "E-Commerce Dashboard",
     category: "Dashboard",
     description:
       "A modern e-commerce dashboard for managing products, orders, sales, and business performance.",
-    github: "https://github.com/kavithaa153/storeflow-ecommerce-dashboard/tree/main/ecommerce-dashboard",
+    github: "https://github.com/kavithaa153/storeflow-ecommerce-dashboard",
     demo: "https://storeflow-ecommerce-dashboard.netlify.app/",
     technologies: ["React", "Vite", "Tailwind CSS"],
     featured: true,
@@ -273,7 +312,8 @@ function Projects() {
                     ))}
                   </div>
 
-                  <div className="mt-6 grid grid-cols-2 gap-3 border-t border-slate-100 pt-5">
+                  <div className={`mt-6 grid ${project.github ? "grid-cols-2" : "grid-cols-1"} gap-3 border-t border-slate-100 pt-5`}>
+                    {project.github && (
                     <a
                       href={project.github}
                       target="_blank"
@@ -284,6 +324,7 @@ function Projects() {
                       <span>GitHub</span>
                       <ArrowUpRight size={14} />
                     </a>
+                    )}
 
                     <a
                       href={project.demo}
