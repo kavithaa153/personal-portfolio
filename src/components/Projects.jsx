@@ -16,7 +16,7 @@ const projects = [
     category: "Web Application",
     description: "A responsive hotel booking application with room search, availability filtering, reservations, cancellations, customer profiles and an admin dashboard.",
     github: "https://github.com/kavithaa153/hillora-hotel-booking",
-    demo: "",
+    demo: "https://hillora-hotel-booking.netlify.app/",
     technologies: ["React", "JavaScript", "Vite", "Tailwind CSS", "React Router", "LocalStorage", "Recharts", "Zod"],
     featured: true,
   },
