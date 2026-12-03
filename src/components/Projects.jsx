@@ -11,22 +11,22 @@ import {
 
 const projects = [
   {
-    id: 8,
-    title: "Eventora – Event Management",
+    id: 12,
+    title: "Hillora – Hotel Booking Management System",
     category: "Web Application",
-    description: "An event management application with event discovery, registration and booking management.",
-    github: "https://github.com/kavithaa153/eventora-event-management",
-    demo: "https://eventora-eventmanagement.netlify.app/",
-    technologies: ["React", "Vite", "Tailwind CSS", "React Router"],
+    description: "A responsive hotel booking application with room search, availability filtering, reservations, cancellations, customer profiles and an admin dashboard.",
+    github: "https://github.com/kavithaa153/hillora-hotel-booking",
+    demo: "",
+    technologies: ["React", "JavaScript", "Vite", "Tailwind CSS", "React Router", "LocalStorage", "Recharts", "Zod"],
     featured: true,
   },
   {
-    id: 9,
-    title: "Haven Home – E-Commerce",
+    id: 11,
+    title: "NexaPeople – Employee Management",
     category: "Web Application",
-    description: "An e-commerce web application for home products.",
-    github: "https://github.com/kavithaa153/haven-home-ecommerce",
-    demo: "https://havehome.netlify.app/",
+    description: "An employee management web application.",
+    github: "https://github.com/kavithaa153/nexapeople-employee-management",
+    demo: "https://nexapeoplee.netlify.app/",
     technologies: [],
     featured: true,
   },
@@ -41,23 +41,77 @@ const projects = [
     featured: true,
   },
   {
-    id: 11,
-    title: "NexaPeople – Employee Management",
+    id: 9,
+    title: "Haven Home – E-Commerce",
     category: "Web Application",
-    description: "An employee management web application.",
-    github: "https://github.com/kavithaa153/nexapeople-employee-management",
-    demo: "https://nexapeoplee.netlify.app/",
+    description: "An e-commerce web application for home products.",
+    github: "https://github.com/kavithaa153/haven-home-ecommerce",
+    demo: "https://havehome.netlify.app/",
     technologies: [],
     featured: true,
   },
   {
-    id: 1,
-    title: "E-Commerce Dashboard",
+    id: 8,
+    title: "Eventora – Event Management",
+    category: "Web Application",
+    description: "An event management application with event discovery, registration and booking management.",
+    github: "https://github.com/kavithaa153/eventora-event-management",
+    demo: "https://eventora-eventmanagement.netlify.app/",
+    technologies: ["React", "Vite", "Tailwind CSS", "React Router"],
+    featured: true,
+  },
+  {
+    id: 7,
+    title: "Hospital Management Website",
+    category: "Website",
+    description:
+      "A hospital website featuring doctor information, medical departments, healthcare services, and contact details.",
+    github: "https://github.com/kavithaa153/hospital-management",
+    demo: "https://grand-choux-4f47f7.netlify.app/",
+    technologies: ["React", "CSS", "React Router"],
+    featured: false,
+  },
+  {
+    id: 6,
+    title: "Authentication Dashboard",
+    category: "Web Application",
+    description:
+      "A responsive authentication interface featuring registration, login forms, and input validation.",
+    github: "https://github.com/kavithaa153/authentication-dashboard",
+    demo: "https://kavithaa-authentication-dashboard.netlify.app/",
+    technologies: ["React", "Vite", "CSS"],
+    featured: false,
+  },
+  {
+    id: 5,
+    title: "HR Management Dashboard",
     category: "Dashboard",
     description:
-      "A modern e-commerce dashboard for managing products, orders, sales, and business performance.",
-    github: "https://github.com/kavithaa153/storeflow-ecommerce-dashboard",
-    demo: "https://storeflow-ecommerce-dashboard.netlify.app/",
+      "An HR dashboard designed to organize employee information and simplify human resource operations.",
+    github: "https://github.com/kavithaa153/hr-intelligence",
+    demo: "https://peoplehub-hr-dashboard.netlify.app/",
+    technologies: ["React", "Vite", "Tailwind CSS"],
+    featured: false,
+  },
+  {
+    id: 4,
+    title: "Helpdesk Support Dashboard",
+    category: "Dashboard",
+    description:
+      "A support management dashboard for tracking tickets, priorities, statuses, and customer issues.",
+    github: "https://github.com/kavithaa153/supportmate-helpdesk",
+    demo: "https://supportmate-helpdesk.netlify.app/login",
+    technologies: ["React", "Vite", "Tailwind CSS"],
+    featured: true,
+  },
+  {
+    id: 3,
+    title: "Travel Booking Dashboard",
+    category: "Dashboard",
+    description:
+      "A travel booking dashboard for exploring destinations and managing bookings, customers, and payments.",
+    github: "https://github.com/kavithaa153/travel-booking-dashboard",
+    demo: "https://travelbookingdashboard.netlify.app/",
     technologies: ["React", "Vite", "Tailwind CSS"],
     featured: true,
   },
@@ -73,59 +127,15 @@ const projects = [
     featured: true,
   },
   {
-    id: 3,
-    title: "Travel Booking Dashboard",
+    id: 1,
+    title: "E-Commerce Dashboard",
     category: "Dashboard",
     description:
-      "A travel booking dashboard for exploring destinations and managing bookings, customers, and payments.",
-    github: "https://github.com/kavithaa153/travel-booking-dashboard",
-    demo: "https://travelbookingdashboard.netlify.app/",
+      "A modern e-commerce dashboard for managing products, orders, sales, and business performance.",
+    github: "https://github.com/kavithaa153/storeflow-ecommerce-dashboard",
+    demo: "https://storeflow-ecommerce-dashboard.netlify.app/",
     technologies: ["React", "Vite", "Tailwind CSS"],
     featured: true,
-  },
-  {
-    id: 4,
-    title: "Helpdesk Support Dashboard",
-    category: "Dashboard",
-    description:
-      "A support management dashboard for tracking tickets, priorities, statuses, and customer issues.",
-    github: "https://github.com/kavithaa153/supportmate-helpdesk",
-    demo: "https://supportmate-helpdesk.netlify.app/login",
-    technologies: ["React", "Vite", "Tailwind CSS"],
-    featured: true,
-  },
-  {
-    id: 5,
-    title: "HR Management Dashboard",
-    category: "Dashboard",
-    description:
-      "An HR dashboard designed to organize employee information and simplify human resource operations.",
-    github: "https://github.com/kavithaa153/hr-intelligence",
-    demo: "https://peoplehub-hr-dashboard.netlify.app/",
-    technologies: ["React", "Vite", "Tailwind CSS"],
-    featured: false,
-  },
-  {
-    id: 6,
-    title: "Authentication Dashboard",
-    category: "Web Application",
-    description:
-      "A responsive authentication interface featuring registration, login forms, and input validation.",
-    github: "https://github.com/kavithaa153/authentication-dashboard",
-    demo: "https://kavithaa-authentication-dashboard.netlify.app/",
-    technologies: ["React", "Vite", "CSS"],
-    featured: false,
-  },
-  {
-    id: 7,
-    title: "Hospital Management Website",
-    category: "Website",
-    description:
-      "A hospital website featuring doctor information, medical departments, healthcare services, and contact details.",
-    github: "https://github.com/kavithaa153/hospital-management",
-    demo: "https://grand-choux-4f47f7.netlify.app/",
-    technologies: ["React", "CSS", "React Router"],
-    featured: false,
   },
 ];
 
@@ -288,7 +298,7 @@ function Projects() {
                   )}
 
                   <span className="absolute bottom-4 right-5 text-sm font-bold tracking-widest text-emerald-700/50">
-                    {String(project.id).padStart(2, "0")}
+                    {String(projects.indexOf(project) + 1).padStart(2, "0")}
                   </span>
                 </div>
 
@@ -312,7 +322,7 @@ function Projects() {
                     ))}
                   </div>
 
-                  <div className={`mt-6 grid ${project.github ? "grid-cols-2" : "grid-cols-1"} gap-3 border-t border-slate-100 pt-5`}>
+                  <div className={`mt-6 grid ${project.github && project.demo ? "grid-cols-2" : "grid-cols-1"} gap-3 border-t border-slate-100 pt-5`}>
                     {project.github && (
                     <a
                       href={project.github}
@@ -326,6 +336,7 @@ function Projects() {
                     </a>
                     )}
 
+                    {project.demo && (
                     <a
                       href={project.demo}
                       target="_blank"
@@ -335,6 +346,7 @@ function Projects() {
                       <span>Live Demo</span>
                       <ExternalLink size={16} />
                     </a>
+                    )}
                   </div>
                 </div>
               </motion.article>
